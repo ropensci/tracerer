@@ -8,7 +8,7 @@
 #' @return the auto correlation time
 #' @author Richèl J.C. Bilderbeek
 calc_act_cpp <- function(sample, sample_interval) {
-    .Call('_tracerer_calc_act_cpp', PACKAGE = 'tracerer', sample, sample_interval)
+    .Call(`_tracerer_calc_act_cpp`, sample, sample_interval)
 }
 
 #' Calculates the standard error of the mean
@@ -16,6 +16,6 @@ calc_act_cpp <- function(sample, sample_interval) {
 #' @return the standard error of the mean
 #' @author Richèl J.C. Bilderbeek
 calc_std_error_of_mean_cpp <- function(sample) {
-    .Call('_tracerer_calc_std_error_of_mean_cpp', PACKAGE = 'tracerer', sample)
+    .Call(`_tracerer_calc_std_error_of_mean_cpp`, sample)
 }
 

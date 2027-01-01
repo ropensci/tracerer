@@ -1,5 +1,5 @@
 # Keep the next three lines for RCpp
-#' @useDynLib tracerer
+#' @useDynLib tracerer, .registration = TRUE
 #' @importFrom Rcpp sourceCpp
 NULL
 

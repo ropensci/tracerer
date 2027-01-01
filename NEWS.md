@@ -2,6 +2,25 @@
 
 Newest versions at top.
 
+# tracerer 2.2.5 (unreleased)
+
+## NEW FEATURES
+
+  * None
+
+## MINOR IMPROVEMENTS
+
+  * None
+
+## BUG FIXES
+
+  * C++ functions can only be called by their registered symbol,
+    which fixes a CRAN NOTE, thanks CRAN
+
+## DEPRECATED AND DEFUNCT
+
+  * None
+
 # tracerer 2.2.4 (2026-02-28)
 
 ## NEW FEATURES
