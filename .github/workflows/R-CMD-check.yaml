@@ -48,7 +48,12 @@ jobs:
         run: testthat::expect_length(list.files(rappdirs::user_cache_dir(appname = "tracerer")), 0)
         shell: Rscript {0}
 
+      # Codecov assigns a commit to one branch only.
+      # As 'main' and 'develop' can be the same commit, only upload from 'main'
       - name: Test coverage
+        if: github.ref == 'refs/heads/main'
+        env:
+          CODECOV_TOKEN: ${{ secrets.CODECOV_TOKEN }}
         run: Rscript -e 'covr::codecov()'
 
       - name: Lint
