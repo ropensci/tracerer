@@ -2,7 +2,7 @@
 
 Newest versions at top.
 
-# tracerer 2.2.5 (unreleased)
+# tracerer 2.2.5 (2027-01-02)
 
 ## NEW FEATURES
 
